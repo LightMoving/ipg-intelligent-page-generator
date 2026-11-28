@@ -3,11 +3,11 @@
  * Plugin Name: IPG — Intelligent Page Generator
  * Plugin URI: https://github.com/Debo Grim/ipg-intelligent-page-generator/
  * Description: Intelligent bulk page generation for Elementor and membership workflows with dynamic variables, previews, rollback, exports, and builder-safe template architecture.
- * Version: 2.6.4
+ * Version: 2.6.5
  * Author: Debo Grim
  * Author URI: https://github.com/Debo Grim/
  * Requires at least: 5.8
- * Tested up to: 7.1
+ * Tested up to: 7.12
  * Requires PHP: 7.4
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -36,7 +36,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('IPG_INTELLIGENT_PAGE_GENERATOR_VERSION')) {
-    define('IPG_INTELLIGENT_PAGE_GENERATOR_VERSION', '2.6.4');
+    define('IPG_INTELLIGENT_PAGE_GENERATOR_VERSION', '2.6.5');
 }
 
 

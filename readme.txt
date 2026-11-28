@@ -2,9 +2,9 @@
 Contributors: angelsrock
 Tags: bulk pages, elementor, bulk posts, duplicate page
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.12
 Requires PHP: 7.4
-Stable tag: 2.6.4
+Stable tag: 2.6.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,7 +60,7 @@ The duplicated page or pages will be created automatically and saved as Drafts o
 
 == Recommended Environment ==
 
-* WordPress 7.0.2 or later
+* WordPress 7.2 or later
 * PHP 8.x
 * Modern page builder and membership-based WordPress environments
 * Memberium / Keap compatible workflows
@@ -127,7 +127,11 @@ Yes. Recent generation history can be exported as CSV, JSON, or Markdown.
 Yes. IPG — Intelligent Page Generator includes structured workflows designed for protected content systems commonly used with Memberium and Keap.
 
 == Changelog ==
+= 2.6.5 =
+* Changes and Updates 7.2
 
+= 2.6.4 =
+* Update WordPress Version
 
 = 2.6.3 =
 * Changing documents
